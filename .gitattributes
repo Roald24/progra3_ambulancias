@@ -1,0 +1,6 @@
+# Finales de línea fijos para que el proyecto ande igual en cualquier compu.
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+# Los .bat de Windows necesitan CRLF para que cmd los lea bien.
+*.bat text eol=crlf

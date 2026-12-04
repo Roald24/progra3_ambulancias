@@ -1,0 +1,15 @@
+# Archivos que Python genera solo (se vuelven a crear al ejecutar)
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales y cachés de herramientas
+.venv/
+venv/
+.mypy_cache/
+
+# Configuración personal de editores y del sistema
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.log
